@@ -1,5 +1,2 @@
-CONTROL MEI 9.9 — pré-testes
-Publique os arquivos na raiz do repositório de testes, substituindo index.html.
-Mantém a chave de armazenamento e formato de backup da série 9.
-Faça backup antes de atualizar. Teste alertas, edição, filtros e cancelamento.
-Dados locais; sem sincronização.
+CONTROL MEI 10.0 — Comércio — testes
+Faça backup da versão 9.9 antes de publicar. Envie index.html, manifest e ícones com nomes originais. Mantém a chave de dados anterior; cadastros antigos de serviços ficam preservados, mas ocultos no estoque e nas novas vendas. Teste antes de comercializar.
