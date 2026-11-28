@@ -1,2 +1,5 @@
-CONTROL MEI 9.8 — testes
-Antes de publicar, exporte backup JSON da 9.7. Envie os arquivos para o repositório de testes, mantendo index.html com esse nome. A chave de armazenamento e o esquema 9 foram mantidos. Não corrige automaticamente compras antigas vinculadas ao produto errado.
+CONTROL MEI 9.9 — pré-testes
+Publique os arquivos na raiz do repositório de testes, substituindo index.html.
+Mantém a chave de armazenamento e formato de backup da série 9.
+Faça backup antes de atualizar. Teste alertas, edição, filtros e cancelamento.
+Dados locais; sem sincronização.
