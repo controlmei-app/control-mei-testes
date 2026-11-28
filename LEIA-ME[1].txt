@@ -1,0 +1,5 @@
+CONTROL MEI 9.9 — pré-testes
+Publique os arquivos na raiz do repositório de testes, substituindo index.html.
+Mantém a chave de armazenamento e formato de backup da série 9.
+Faça backup antes de atualizar. Teste alertas, edição, filtros e cancelamento.
+Dados locais; sem sincronização.
