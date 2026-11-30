@@ -1,2 +1,4 @@
-CONTROL MEI 10.4.1 — pré-lançamento
+CONTROL MEI 10.4.2 — pré-lançamento
 Acabamento do relatório PDF: gráfico ampliado, datas e valores sem quebra, pendências vencidas destacadas e pagamentos em reais. Preserve o backup JSON antes de atualizar. Substitua os arquivos no GitHub Pages de testes. Na impressão, desative cabeçalhos e rodapés do navegador.
+
+10.4.2: gráfico circular ampliado, anel mais fino e legenda central abreviada. Aviso de impressão preservado.
