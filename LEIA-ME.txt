@@ -1,2 +1,2 @@
-CONTROL MEI 10.4 — pré-lançamento
-Atualização do relatório PDF. Preserve o backup JSON antes de atualizar. Substitua os arquivos no GitHub Pages. Na impressão, desative cabeçalhos e rodapés do navegador.
+CONTROL MEI 10.4.1 — pré-lançamento
+Acabamento do relatório PDF: gráfico ampliado, datas e valores sem quebra, pendências vencidas destacadas e pagamentos em reais. Preserve o backup JSON antes de atualizar. Substitua os arquivos no GitHub Pages de testes. Na impressão, desative cabeçalhos e rodapés do navegador.
