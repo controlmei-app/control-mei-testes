@@ -1,2 +1,2 @@
-CONTROL MEI 10.2 — testes
-Preserva esquema de backup 9. Alertas de faturamento, formulário de quitação, CSV revisado e relatório visual imprimível. PDF via impressão do navegador. Excel XLSX ainda pendente. Testar antes de publicar comercialmente.
+CONTROL MEI 10.3 — pré-lançamento
+Publique os arquivos na raiz do repositório de testes. Preserve o backup JSON da 10.2. Excel nativo gerado localmente, sem servidor. Teste antes de publicar em produção.
