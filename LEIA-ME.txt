@@ -1,2 +1,2 @@
-CONTROL MEI 10.3 — pré-lançamento
-Publique os arquivos na raiz do repositório de testes. Preserve o backup JSON da 10.2. Excel nativo gerado localmente, sem servidor. Teste antes de publicar em produção.
+CONTROL MEI 10.3.1 — acabamento comercial
+Publique os cinco arquivos na raiz do repositório de testes. Preserve o backup JSON anterior. Relatório PDF via impressão do navegador. Excel e CSV removidos da interface. Registros antigos preservados. Teste antes de publicar em produção.
