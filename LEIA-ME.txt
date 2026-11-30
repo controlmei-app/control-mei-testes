@@ -1,2 +1,2 @@
-CONTROL MEI 10.0 — Comércio — testes
-Faça backup da versão 9.9 antes de publicar. Envie index.html, manifest e ícones com nomes originais. Mantém a chave de dados anterior; cadastros antigos de serviços ficam preservados, mas ocultos no estoque e nas novas vendas. Teste antes de comercializar.
+CONTROL MEI 10.1 — testes
+Substitua os cinco arquivos no repositório de testes, sem sufixos [1]. Faça backup antes. Mantém formato control-mei-v9 e armazenamento anterior. Não inclui dados de clientes. Comparativo de preços e melhorias visuais.
