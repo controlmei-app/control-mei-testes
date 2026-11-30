@@ -1,2 +1,2 @@
-CONTROL MEI 10.1 — testes
-Substitua os cinco arquivos no repositório de testes, sem sufixos [1]. Faça backup antes. Mantém formato control-mei-v9 e armazenamento anterior. Não inclui dados de clientes. Comparativo de preços e melhorias visuais.
+CONTROL MEI 10.2 — testes
+Preserva esquema de backup 9. Alertas de faturamento, formulário de quitação, CSV revisado e relatório visual imprimível. PDF via impressão do navegador. Excel XLSX ainda pendente. Testar antes de publicar comercialmente.
