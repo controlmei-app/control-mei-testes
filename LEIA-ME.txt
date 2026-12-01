@@ -1,4 +1,5 @@
-CONTROL MEI 10.4.2 — pré-lançamento
-Acabamento do relatório PDF: gráfico ampliado, datas e valores sem quebra, pendências vencidas destacadas e pagamentos em reais. Preserve o backup JSON antes de atualizar. Substitua os arquivos no GitHub Pages de testes. Na impressão, desative cabeçalhos e rodapés do navegador.
-
-10.4.2: gráfico circular ampliado, anel mais fino e legenda central abreviada. Aviso de impressão preservado.
+CONTROL MEI 11.0 RC1 — validação comercial
+Base 10.4.2; mesma chave e estrutura de dados. Faça backup antes de atualizar.
+Novidades: boas-vindas para instalações vazias, saldo inicial opcional, guia rápido.
+Não há integração de pagamento, autenticação ou licença. Não comercialize como acesso protegido.
+Publique somente no ambiente de testes.
